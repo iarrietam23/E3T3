@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com"
+      xmlns:fx="http://javafx.com"
+      fx:controller="app.AplikazioKontrolagilua">
+
+    <!-- TextField -->
+    <Label text="Izena:"/>
+    <TextField fx:id="izena" promptText="Sartu izena"/>
+
+    <!-- TextArea -->
+    <Label text="Oharrak:"/>
+    <TextArea fx:id="oharrak" prefRowCount="4" promptText="Sartu zure oharra"/>
+
+    <!-- PasswordField -->
+    <Label text="Pasahitza:"/>
+    <PasswordField fx:id="pasahitza" promptText="Sartu pasahitza"/>
+
+    <!-- ComboBox -->
+    <Label text="Herria:"/>
+    <ComboBox fx:id="herriaZerrenda"/>
+
+    <!-- ChoiceBox -->
+    <Label text="Sexua:"/>
+    <ChoiceBox fx:id="sexuaAukera"/>
+
+    <!-- RadioButton -->
+    <Label text="Aukeratu biltegia:"/>
+    <HBox spacing="10">
+        <RadioButton fx:id="r1" text="Datu-basea"/>
+        <RadioButton fx:id="r2" text="Fitxategia"/>
+        <RadioButton fx:id="r3" text="Kontsola"/>
+    </HBox>
+
+    <!-- CheckBox -->
+    <CheckBox fx:id="adosKontrola" text="Ados nago datuen trataerarekin"/>
+
+    <!-- Botoiak -->
+    <HBox spacing="10">
+        <Button text="Garbitu" onAction="#garbitu"/>
+        <Button text="Bidali" onAction="#bidali"/>
+    </HBox>
+
+</VBox>
